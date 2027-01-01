@@ -75,10 +75,10 @@ class callbacks {
         }
 
         // Course-specific logic.
-        if ($PAGE->context->contextlevel == CONTEXT_COURSE
+        if (
+            $PAGE->context->contextlevel == CONTEXT_COURSE
             || ($PAGE->context->contextlevel == CONTEXT_MODULE && isset($COURSE->id) && $COURSE->id > 1)
         ) {
-
             $title = format_string($COURSE->fullname);
             $context = \context_course::instance($COURSE->id);
 
