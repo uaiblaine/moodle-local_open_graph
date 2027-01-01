@@ -22,12 +22,12 @@
  * @license   https://www.gnu.org/licenses/gpl-3.0.html GNU GPL v3
  */
 
-$string['pluginname'] = 'Open Graph';
+$string['cachedef_opengraphtags'] = 'Cache for Open Graph tags.';
 $string['defaultdescription'] = 'Default description';
 $string['defaultdescription_desc'] = 'This description will be used if no specific one is set.';
 $string['defaultimage'] = 'Default image';
 $string['defaultimage_desc'] = 'This image will be used as the default Open Graph image if no specific one is set.';
-$string['privacy:metadata'] = 'The Open Graph plugin does not store any personal data.';
-$string['cachedef_opengraphtags'] = 'Cache for Open Graph tags.';
 $string['enabletwittertags'] = 'Enable Twitter meta tags';
 $string['enabletwittertags_desc'] = 'Enable or disable the inclusion of Twitter meta tags in the Open Graph plugin.';
+$string['pluginname'] = 'Open Graph';
+$string['privacy:metadata'] = 'The Open Graph plugin does not store any personal data.';
